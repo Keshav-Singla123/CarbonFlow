@@ -1,0 +1,21 @@
+trip_id,traveler_name,travel_date,origin,destination,category,distance_km,hotel_nights,transport_mode,cost_usd
+TR-0001,Asha Mehra,2025-01-06,DEL,BOM,flight,1148,,air,240
+TR-0002,Rohan Shah,2025-01-08,BOM,BLR,flight,842,,air,190
+TR-0003,Neha Rao,2025-01-12,BLR,DEL,flight,,,air,260
+TR-0004,Arjun Sen,2025-01-13,Delhi,Mumbai,hotel,,3,hotel,420
+TR-0005,Maya Iyer,2025-01-15,Bengaluru,Chennai,ground,346,,taxi,130
+TR-0006,Kabir Das,2025-01-18,DEL,LHR,flight,6706,,air,980
+TR-0007,Tara Bose,2025-01-20,LHR,JFK,flight,5540,,air,1100
+TR-0008,Ishan Gupta,2025-01-22,JFK,LHR,flight,,,air,1050
+TR-0009,Anika Nair,2025-01-25,London,London,hotel,,4,hotel,760
+TR-0010,Dev Malhotra,2025-01-28,Mumbai,Pune,ground,149,,rail,35
+TR-0011,Priya Menon,2025-02-02,BOM,DEL,flight,1148,,air,220
+TR-0012,Sameer Khan,2025-02-04,BLR,BOM,flight,842,,air,185
+TR-0013,Lina Thomas,2025-02-07,DEL,BLR,flight,,,air,230
+TR-0014,Vikram Jain,2025-02-09,Bengaluru,Bengaluru,hotel,,2,hotel,260
+TR-0015,Nisha Patel,2025-02-10,Delhi,Gurgaon,ground,32,,car,22
+TR-0016,Amit Verma,2025-02-14,DEL,JFK,flight,11760,,air,1350
+TR-0017,Meera Sood,2025-02-18,JFK,DEL,flight,11760,,air,1280
+TR-0018,Farah Ali,2025-02-22,New York,New York,hotel,,5,hotel,1150
+TR-0019,Om Prakash,2025-02-25,Chennai,Bengaluru,ground,346,,rail,48
+TR-0020,Leela Roy,2025-02-28,LHR,DEL,flight,6706,,air,910

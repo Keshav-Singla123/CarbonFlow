@@ -1,0 +1,16 @@
+start_date,end_date,meter_id,facility_name,consumption_kwh,demand_kw,tariff_code,supplier
+2025-01-01,2025-01-31,MTR-1001,Berlin Plant,48200,310,IND-A,Stadtwerke Berlin
+2025-01-01,2025-02-20,MTR-1002,Munich Office,21800,140,COM-B,Isar Energy
+2025-01-05,2025-02-04,MTR-1003,Hamburg Warehouse,35250,220,IND-A,Hanse Power
+2025-01-10,2025-02-09,MTR-1004,Frankfurt Hub,40110,265,IND-C,MainGrid
+2025-01-15,2025-02-14,MTR-1005,Cologne Lab,15980,88,COM-A,Rhein Energie
+2025-02-01,2025-03-03,MTR-1006,Dresden Plant,52900,350,IND-A,Elbe Power
+2025-02-01,2025-03-22,MTR-1007,Stuttgart Office,18420,112,COM-B,Neckar Utility
+2025-02-05,2025-03-07,MTR-1008,Leipzig Depot,26750,176,IND-B,Sachsen Energy
+2025-02-10,2025-03-12,MTR-1009,Bremen Warehouse,30140,201,IND-B,Weser Grid
+2025-02-15,2025-03-17,MTR-1010,Hannover Site,0,90,COM-A,Nord Power
+2025-03-01,2025-03-31,MTR-1011,Nuremberg Office,14300,82,COM-A,Franconia Energy
+2025-03-05,2025-04-04,MTR-1012,Essen Plant,47600,315,IND-A,RuhrGrid
+2025-03-10,2025-04-09,MTR-1013,Dortmund Hub,33580,225,IND-B,RuhrGrid
+2025-03-15,2025-04-14,MTR-1014,Bonn Office,12670,76,COM-A,Rhein Energie
+2025-03-20,2025-04-19,MTR-1015,Kiel Depot,22640,150,IND-C,Baltic Utility
