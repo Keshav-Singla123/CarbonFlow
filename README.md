@@ -59,28 +59,35 @@ Use these files for upload testing:
 - `backend/sample_data/utility_sample.csv`
 - `backend/sample_data/travel_sample.csv`
 
-## Railway Backend Deployment
+## Render Backend Deployment
 
-Deploy the `backend` directory as the Railway service root.
+Deploy the `backend` directory as a Render Web Service.
+
+Recommended Render settings:
+
+- Root Directory: `backend`
+- Runtime: `Python 3`
+- Build Command: `pip install -r requirements.txt`
+- Start Command: `python manage.py migrate --noinput && gunicorn breatheesg.wsgi --log-file -`
 
 Set environment variables:
 
-- `DATABASE_URL`
 - `SECRET_KEY`
 - `DEBUG=False`
 - `ALLOWED_HOSTS`
 - `CORS_ALLOWED_ORIGINS`
 
-Railway uses `backend/Procfile`:
+For the current deployment:
 
-```Procfile
-web: gunicorn breatheesg.wsgi --log-file -
+```env
+ALLOWED_HOSTS=carbonflow-backend-28cq.onrender.com
+CORS_ALLOWED_ORIGINS=https://carbon-flow-chi.vercel.app
 ```
 
-Run migrations after deploy:
+If a managed Postgres database is added, also set:
 
-```bash
-python manage.py migrate
+```env
+DATABASE_URL=your-render-postgres-database-url
 ```
 
 ## Vercel Frontend Deployment
@@ -90,5 +97,5 @@ Deploy the `frontend` directory as the Vercel project root.
 Set:
 
 ```bash
-VITE_API_BASE_URL=https://your-railway-service.up.railway.app/api
+VITE_API_BASE_URL=https://carbonflow-backend-28cq.onrender.com/api
 ```
